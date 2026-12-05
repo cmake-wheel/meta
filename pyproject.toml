@@ -14,7 +14,7 @@ requires-python = ">=3.10"
 dependencies = [
   "crocoddyl>=3.1.0",
   "graphviz>=0.21",
-  "httpx>=0.28.1",
+  "httpx>=0.29.0",
   "ndcurves>=2.1.0",
   "pin>=4.1.0",
   "tsid>=1.9.0"
